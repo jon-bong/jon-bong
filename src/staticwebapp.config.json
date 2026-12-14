@@ -6,6 +6,12 @@
   "mimeTypes": {
     ".svg": "image/svg+xml"
   },
+  "routes": [
+    {
+      "route": "/horology",
+      "rewrite": "/horology.html"
+    }
+  ],
   "responseOverrides": {
     "404": {
       "statusCode": 404,
