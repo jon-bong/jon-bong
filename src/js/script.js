@@ -54,4 +54,17 @@ document.addEventListener("DOMContentLoaded", function() {
             window.open(folder + fileName, '_blank');
         });
     }
+
+    const downloadResumeHorologyBtn = document.getElementById("download-resume-horology-btn");
+    
+    if (downloadResumeHorologyBtn) {
+        downloadResumeHorologyBtn.addEventListener("click", function() {
+            // Points securely to the assets sibling folder
+            const folder = "././assets/docs/";
+            const fileName = "Jonathan_Bong_Resume_Watchmaking_Online.pdf";
+            
+            // Opens the PDF safely in a new tab upon a real human click
+            window.open(folder + fileName, '_blank');
+        });
+    }
 });
