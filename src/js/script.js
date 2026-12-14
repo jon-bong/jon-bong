@@ -67,4 +67,10 @@ document.addEventListener("DOMContentLoaded", function() {
             window.open(folder + fileName, '_blank');
         });
     }
+
+    // dynamic copyright year update
+    const yearSpan = document.getElementById("copyright-year");
+    if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+    }
 });
