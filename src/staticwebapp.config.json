@@ -8,6 +8,10 @@
   },
   "routes": [
     {
+      "route": "/technology",
+      "rewrite": "/technology.html"
+    },
+    {
       "route": "/horology",
       "rewrite": "/horology.html"
     }
